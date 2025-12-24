@@ -1,0 +1,6 @@
+# Ignorar arquivos objeto
+*.o
+# Ignorar executáveis (Windows)
+*.exe
+# Ignorar arquivos temporários do sistema
+Thumbs.db
