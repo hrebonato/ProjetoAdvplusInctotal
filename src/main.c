@@ -57,6 +57,7 @@
 int main() {
 	setlocale(LC_ALL, "Portuguese");
 	printf("Inicio do Main...\n");
+	printf("Para uso do teste com Git.");
 	mensagemUm();
 	mensagemDois();
 	printf("Fim do programa.\n");
